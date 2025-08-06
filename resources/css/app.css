@@ -1,0 +1,54 @@
+/* Fuentes personalizadas INSOLVA */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Variables CSS para colores INSOLVA */
+:root {
+  /* Colores primarios del logo */
+  --insolva-green: #6DBB6F;
+  --insolva-turquoise: #27B4C2;
+  --insolva-dark-blue: #0B2B4A;
+  
+  /* Colores secundarios */
+  --insolva-medium-blue: #4AA3C0;
+  --insolva-light-green: #A4D29C;
+  
+  /* Colores de apoyo */
+  --insolva-white: #FFFFFF;
+  --insolva-gray: #6B7280;
+  --insolva-light-gray: #F3F4F6;
+}
+
+/* Estilos base personalizados */
+@layer base {
+  html {
+    font-family: 'Open Sans', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    color: var(--insolva-dark);
+  }
+}
+
+/* Componentes personalizados */
+@layer components {
+  .btn-primary {
+    @apply bg-insolva-turquoise hover:bg-insolva-medium-blue text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-insolva-green hover:bg-insolva-light-green hover:text-insolva-dark-blue text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-insolva-dark-blue mb-6;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow duration-300 border-l-4 border-insolva-turquoise;
+  }
+}
